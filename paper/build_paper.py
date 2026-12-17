@@ -537,7 +537,7 @@ def main():
         doc.add_paragraph(ref, style="Paper Ref")
 
     doc.add_paragraph("项目源代码：https://github.com/LosRhythm/kgqa-hybrid", style="Paper Note")
-    doc.add_paragraph("演示视频：随课程提交（不超过 1 分钟）。", style="Paper Note")
+    doc.add_paragraph("演示视频：docs/demo.mp4（49 秒，≤1 分钟，仓库内提供）。", style="Paper Note")
     doc.add_paragraph("数据来源：MetaQA（CC 许可）[1]。", style="Paper Note")
 
     doc.save(OUT)

@@ -1,0 +1,240 @@
+{
+ "model": "model_k10_s1.json",
+ "examples": 14872,
+ "intent_accuracy": 0.9475,
+ "answer_hit1": 0.9516,
+ "answer_f1": 0.9514,
+ "answer_exact": 0.9502,
+ "elapsed_seconds": 4.24,
+ "budgets": {
+  "1": {
+   "intent_recall": 0.9475,
+   "answer_recall": 0.9517,
+   "f1_union": 0.9514,
+   "avg_candidates": 6.04,
+   "avg_expansions": 9.98
+  },
+  "3": {
+   "intent_recall": 0.9737,
+   "answer_recall": 0.9774,
+   "f1_union": 0.8457,
+   "avg_candidates": 10.95,
+   "avg_expansions": 17.88
+  },
+  "5": {
+   "intent_recall": 1.0,
+   "answer_recall": 1.0,
+   "f1_union": 0.6704,
+   "avg_candidates": 13.68,
+   "avg_expansions": 21.22
+  }
+ },
+ "confidence": {
+  "0.3": {
+   "coverage": 1.0,
+   "accuracy_on_answered": 0.9475,
+   "correct_answered": 14872
+  },
+  "0.4": {
+   "coverage": 0.9955,
+   "accuracy_on_answered": 0.9472,
+   "correct_answered": 14805
+  },
+  "0.5": {
+   "coverage": 0.9855,
+   "accuracy_on_answered": 0.9467,
+   "correct_answered": 14656
+  },
+  "0.6": {
+   "coverage": 0.977,
+   "accuracy_on_answered": 0.9522,
+   "correct_answered": 14530
+  },
+  "0.7": {
+   "coverage": 0.9451,
+   "accuracy_on_answered": 0.9562,
+   "correct_answered": 14055
+  },
+  "0.8": {
+   "coverage": 0.9322,
+   "accuracy_on_answered": 0.9647,
+   "correct_answered": 13864
+  },
+  "0.9": {
+   "coverage": 0.9108,
+   "accuracy_on_answered": 0.9809,
+   "correct_answered": 13546
+  },
+  "0.95": {
+   "coverage": 0.8893,
+   "accuracy_on_answered": 0.9833,
+   "correct_answered": 13225
+  }
+ },
+ "errors": [
+  {
+   "question": "the films directed by [Philippe Grandrieux] starred which actors",
+   "gold_intent": "directed_by(-1) -> starred_actors(+1)",
+   "pred_intent": "written_by(-1) -> starred_actors(+1)",
+   "p_true": 0.014,
+   "p_pred": 0.7096,
+   "gold": [
+    "Elina Löwensohn",
+    "Marc Barbé"
+   ],
+   "pred": [
+    "Elina Löwensohn",
+    "Marc Barbé"
+   ]
+  },
+  {
+   "question": "the films acted by [Stefano Dionisi] were written by who",
+   "gold_intent": "starred_actors(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0048,
+   "p_pred": 0.6334,
+   "gold": [
+    "Gérard Corbiau"
+   ],
+   "pred": []
+  },
+  {
+   "question": "which films share the screenwriter with [King Arthur]",
+   "gold_intent": "written_by(+1) -> written_by(-1)",
+   "pred_intent": "written_by(-1) -> written_by(+1)",
+   "p_true": 0.157,
+   "p_pred": 0.7465,
+   "gold": [
+    "Amistad"
+   ],
+   "pred": []
+  },
+  {
+   "question": "the films acted by [Edmund Purdom] were written by who",
+   "gold_intent": "starred_actors(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0048,
+   "p_pred": 0.6334,
+   "gold": [
+    "Joseph Breen",
+    "Maurice Zimm",
+    "Samuel James Larsen"
+   ],
+   "pred": []
+  },
+  {
+   "question": "what types are the films starred by [Ricardo Montalban]",
+   "gold_intent": "starred_actors(-1) -> has_genre(+1)",
+   "pred_intent": "written_by(-1) -> has_genre(+1)",
+   "p_true": 0.0022,
+   "p_pred": 0.8775,
+   "gold": [
+    "Drama",
+    "Music",
+    "War"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are the directors of the movies acted by [Lee Strasberg]",
+   "gold_intent": "starred_actors(-1) -> directed_by(+1)",
+   "pred_intent": "written_by(-1) -> directed_by(+1)",
+   "p_true": 0.1554,
+   "p_pred": 0.5849,
+   "gold": [
+    "Martin Brest"
+   ],
+   "pred": []
+  },
+  {
+   "question": "which films share the screenwriter with [Much Ado About Nothing]",
+   "gold_intent": "written_by(+1) -> written_by(-1)",
+   "pred_intent": "written_by(-1) -> written_by(+1)",
+   "p_true": 0.157,
+   "p_pred": 0.7465,
+   "gold": [
+    "A Midsummer Night's Dream",
+    "As You Like It",
+    "Buffy the Vampire Slayer",
+    "Chimes at Midnight",
+    "Coriolanus",
+    "Haider"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are the directors of the movies acted by [Justin Bartha]",
+   "gold_intent": "starred_actors(-1) -> directed_by(+1)",
+   "pred_intent": "written_by(-1) -> directed_by(+1)",
+   "p_true": 0.1554,
+   "p_pred": 0.5849,
+   "gold": [
+    "Bart Freundlich",
+    "Jon Turteltaub",
+    "Kevin Asch",
+    "Todd Phillips"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who wrote the screenplay for the movies starred by [Chris Stapp]",
+   "gold_intent": "starred_actors(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0064,
+   "p_pred": 0.9936,
+   "gold": [
+    "Matt Heath"
+   ],
+   "pred": [
+    "Matt Heath"
+   ]
+  },
+  {
+   "question": "what were the release dates of [Alexandra Bastedo] acted films",
+   "gold_intent": "starred_actors(-1) -> release_year(+1)",
+   "pred_intent": "directed_by(-1) -> release_year(+1)",
+   "p_true": 0.0033,
+   "p_pred": 0.9946,
+   "gold": [
+    "1972"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who is listed as screenwriter of [Susanna Fogel] directed films",
+   "gold_intent": "directed_by(-1) -> written_by(+1)",
+   "pred_intent": "starred_actors(-1) -> written_by(+1)",
+   "p_true": 0.0004,
+   "p_pred": 0.9079,
+   "gold": [
+    "Joni Lefkowitz"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who wrote the screenplay for the movies starred by [Rumi Hiiragi]",
+   "gold_intent": "starred_actors(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0064,
+   "p_pred": 0.9936,
+   "gold": [
+    "Hayao Miyazaki"
+   ],
+   "pred": []
+  }
+ ],
+ "meta": {
+  "k_per_intent": 10,
+  "seed": 1,
+  "calib_size": 500,
+  "calib_seed": 42,
+  "ga_seed": 1,
+  "calib_accuracy": 0.926,
+  "train_examples": 210,
+  "intents": 21,
+  "feature_fn": "char",
+  "ga_seconds": 0.132,
+  "test_intent_accuracy": 0.9475,
+  "test_examples": 14872
+ }
+}

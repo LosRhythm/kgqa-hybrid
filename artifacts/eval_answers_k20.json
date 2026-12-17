@@ -1,0 +1,253 @@
+{
+ "model": "model_k20_s1.json",
+ "examples": 14872,
+ "intent_accuracy": 0.9774,
+ "answer_hit1": 0.9792,
+ "answer_f1": 0.9791,
+ "answer_exact": 0.9785,
+ "elapsed_seconds": 4.05,
+ "budgets": {
+  "1": {
+   "intent_recall": 0.9774,
+   "answer_recall": 0.9794,
+   "f1_union": 0.9791,
+   "avg_candidates": 6.15,
+   "avg_expansions": 10.15
+  },
+  "3": {
+   "intent_recall": 0.9946,
+   "answer_recall": 0.9953,
+   "f1_union": 0.9229,
+   "avg_candidates": 8.42,
+   "avg_expansions": 14.43
+  },
+  "5": {
+   "intent_recall": 0.9974,
+   "answer_recall": 0.998,
+   "f1_union": 0.8822,
+   "avg_candidates": 8.89,
+   "avg_expansions": 15.06
+  }
+ },
+ "confidence": {
+  "0.3": {
+   "coverage": 1.0,
+   "accuracy_on_answered": 0.9774,
+   "correct_answered": 14872
+  },
+  "0.4": {
+   "coverage": 1.0,
+   "accuracy_on_answered": 0.9774,
+   "correct_answered": 14872
+  },
+  "0.5": {
+   "coverage": 1.0,
+   "accuracy_on_answered": 0.9774,
+   "correct_answered": 14872
+  },
+  "0.6": {
+   "coverage": 1.0,
+   "accuracy_on_answered": 0.9774,
+   "correct_answered": 14872
+  },
+  "0.7": {
+   "coverage": 0.9943,
+   "accuracy_on_answered": 0.9773,
+   "correct_answered": 14787
+  },
+  "0.8": {
+   "coverage": 0.9943,
+   "accuracy_on_answered": 0.9773,
+   "correct_answered": 14787
+  },
+  "0.9": {
+   "coverage": 0.9943,
+   "accuracy_on_answered": 0.9773,
+   "correct_answered": 14787
+  },
+  "0.95": {
+   "coverage": 0.9917,
+   "accuracy_on_answered": 0.9798,
+   "correct_answered": 14749
+  }
+ },
+ "errors": [
+  {
+   "question": "who are movie co-writers of [Al Pacino]",
+   "gold_intent": "written_by(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0003,
+   "p_pred": 0.9816,
+   "gold": [
+    "William Shakespeare"
+   ],
+   "pred": [
+    "Ira Lewis",
+    "William Shakespeare"
+   ]
+  },
+  {
+   "question": "who are movie co-writers of [Julian Fellowes]",
+   "gold_intent": "written_by(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0003,
+   "p_pred": 0.9816,
+   "gold": [
+    "Bob Balaban",
+    "Lucy M. Boston",
+    "Nigel Balchin",
+    "Robert Altman"
+   ],
+   "pred": [
+    "Lucy M. Boston",
+    "Nigel Balchin"
+   ]
+  },
+  {
+   "question": "who is listed as screenwriter of [Susanna Fogel] directed films",
+   "gold_intent": "directed_by(-1) -> written_by(+1)",
+   "pred_intent": "starred_actors(-1) -> written_by(+1)",
+   "p_true": 0.0,
+   "p_pred": 0.9098,
+   "gold": [
+    "Joni Lefkowitz"
+   ],
+   "pred": []
+  },
+  {
+   "question": "what are the main languages in [Ethan Hawke] acted films",
+   "gold_intent": "starred_actors(-1) -> in_language(+1)",
+   "pred_intent": "directed_by(-1) -> in_language(+1)",
+   "p_true": 0.0,
+   "p_pred": 0.9999,
+   "gold": [
+    "English",
+    "French",
+    "Italian",
+    "Japanese",
+    "Polish",
+    "Russian"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who is listed as screenwriter of [Gary Weis] directed films",
+   "gold_intent": "directed_by(-1) -> written_by(+1)",
+   "pred_intent": "starred_actors(-1) -> written_by(+1)",
+   "p_true": 0.0,
+   "p_pred": 0.9098,
+   "gold": [
+    "Eric Idle"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are the actors of the screenwriter [Pascale Ferran]",
+   "gold_intent": "written_by(-1) -> starred_actors(+1)",
+   "pred_intent": "written_by(+1) -> written_by(-1)",
+   "p_true": 0.0077,
+   "p_pred": 0.9654,
+   "gold": [
+    "Marina Hands"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are movie co-writers of [King Vidor]",
+   "gold_intent": "written_by(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0003,
+   "p_pred": 0.9816,
+   "gold": [
+    "Leo Tolstoy",
+    "Nikolaus Geyrhalter",
+    "Wolfgang Widerhofer"
+   ],
+   "pred": [
+    "Arch Oboler",
+    "Ayn Rand",
+    "David O. Selznick",
+    "Edwin H. Knopf",
+    "Elmer Rice",
+    "Frances Marion"
+   ]
+  },
+  {
+   "question": "what are the main languages in [François Damiens] acted films",
+   "gold_intent": "starred_actors(-1) -> in_language(+1)",
+   "pred_intent": "directed_by(-1) -> in_language(+1)",
+   "p_true": 0.0,
+   "p_pred": 0.9999,
+   "gold": [
+    "French"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are the actors of the screenwriter [Roger Vercel]",
+   "gold_intent": "written_by(-1) -> starred_actors(+1)",
+   "pred_intent": "written_by(+1) -> written_by(-1)",
+   "p_true": 0.0077,
+   "p_pred": 0.9654,
+   "gold": [
+    "Jean Gabin",
+    "Madeleine Renaud",
+    "Michèle Morgan"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who is listed as screenwriter of [Julie Davis] directed films",
+   "gold_intent": "directed_by(-1) -> written_by(+1)",
+   "pred_intent": "starred_actors(-1) -> written_by(+1)",
+   "p_true": 0.0,
+   "p_pred": 0.9098,
+   "gold": [
+    "Dan Bucatinsky"
+   ],
+   "pred": []
+  },
+  {
+   "question": "the films directed by [Jules Stewart] were written by who",
+   "gold_intent": "directed_by(-1) -> written_by(+1)",
+   "pred_intent": "written_by(-1) -> directed_by(+1)",
+   "p_true": 0.0006,
+   "p_pred": 0.9994,
+   "gold": [
+    "Jared Kurt"
+   ],
+   "pred": []
+  },
+  {
+   "question": "who are movie co-writers of [Robert F. Hill]",
+   "gold_intent": "written_by(-1) -> written_by(+1)",
+   "pred_intent": "directed_by(-1) -> written_by(+1)",
+   "p_true": 0.0003,
+   "p_pred": 0.9816,
+   "gold": [
+    "Edgar Rice Burroughs",
+    "Lillian Valentine"
+   ],
+   "pred": [
+    "Basil Dickey",
+    "Edgar Rice Burroughs",
+    "Lillian Valentine",
+    "Walter Anthony"
+   ]
+  }
+ ],
+ "meta": {
+  "k_per_intent": 20,
+  "seed": 1,
+  "calib_size": 500,
+  "calib_seed": 42,
+  "ga_seed": 1,
+  "calib_accuracy": 0.978,
+  "train_examples": 420,
+  "intents": 21,
+  "feature_fn": "char",
+  "ga_seconds": 0.134,
+  "test_intent_accuracy": 0.9774,
+  "test_examples": 14872
+ }
+}

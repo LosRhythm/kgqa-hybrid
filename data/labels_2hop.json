@@ -1,0 +1,2942 @@
+{
+ "[x] directed films together with who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 138
+ },
+ "the actor [x] acted together with who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 809
+ },
+ "the actor [x] appeared in the same movie with who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 741
+ },
+ "the actor [x] co-starred with who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 742
+ },
+ "the actor [x] is a co-star of who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 826
+ },
+ "the actor [x] starred together with who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 727
+ },
+ "the actor in [x] also appears in which films": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 916
+ },
+ "the actor in [x] also appears in which movies": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 894
+ },
+ "the actor of [x] also starred in which films": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 938
+ },
+ "the actor of [x] also starred in which movies": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 968
+ },
+ "the director [x] co-directed films with who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 140
+ },
+ "the director [x] co-directed movies with who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 146
+ },
+ "the director of [x] also directed which films": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 919
+ },
+ "the director of [x] also directed which movies": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 866
+ },
+ "the director of [x] is also the director of which films": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 898
+ },
+ "the director of [x] is also the director of which movies": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 932
+ },
+ "the films acted by [x] were directed by who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 753
+ },
+ "the films acted by [x] were in which genres": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 716
+ },
+ "the films acted by [x] were in which languages": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 255
+ },
+ "the films acted by [x] were released in which years": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 825
+ },
+ "the films acted by [x] were written by who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 654
+ },
+ "the films directed by [x] starred which actors": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 384
+ },
+ "the films directed by [x] were in which genres": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 440
+ },
+ "the films directed by [x] were in which languages": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 154
+ },
+ "the films directed by [x] were released in which years": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 524
+ },
+ "the films directed by [x] were written by who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 280
+ },
+ "the films written by [x] starred which actors": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 702
+ },
+ "the films written by [x] were directed by who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 589
+ },
+ "the films written by [x] were in which genres": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 669
+ },
+ "the films written by [x] were in which languages": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 204
+ },
+ "the films written by [x] were released in which years": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 804
+ },
+ "the movies directed by [x] starred who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 396
+ },
+ "the movies directed by [x] were in which genres": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 398
+ },
+ "the movies directed by [x] were in which languages": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 119
+ },
+ "the movies directed by [x] were released in which years": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 481
+ },
+ "the movies directed by [x] were written by who": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 317
+ },
+ "the movies starred by [x] were directed by who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 755
+ },
+ "the movies starred by [x] were in which genres": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 673
+ },
+ "the movies starred by [x] were in which languages": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 255
+ },
+ "the movies starred by [x] were released in which years": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 819
+ },
+ "the movies starred by [x] were written by who": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 690
+ },
+ "the movies written by [x] starred who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 640
+ },
+ "the movies written by [x] were directed by who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 625
+ },
+ "the movies written by [x] were in which genres": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 685
+ },
+ "the movies written by [x] were in which languages": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 216
+ },
+ "the movies written by [x] were released in which years": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 844
+ },
+ "the screenwriter [x] co-wrote films with who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 587
+ },
+ "the screenwriter [x] co-wrote movies with who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 569
+ },
+ "the screenwriter [x] wrote films together with who": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 540
+ },
+ "the screenwriter of [x] also wrote which films": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 708
+ },
+ "the screenwriter of [x] also wrote which movies": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 662
+ },
+ "the scriptwriter of [x] also wrote movies": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 704
+ },
+ "the scriptwriter of [x] also wrote which films": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 729
+ },
+ "what are the films that are directed by the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 893
+ },
+ "what are the films that have the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 933
+ },
+ "what are the films that have the same screenwriter of [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 720
+ },
+ "what are the genres of the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 394
+ },
+ "what are the genres of the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 683
+ },
+ "what are the genres of the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 716
+ },
+ "what are the genres of the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 698
+ },
+ "what are the genres of the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 385
+ },
+ "what are the genres of the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 665
+ },
+ "what are the languages spoken in the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 153
+ },
+ "what are the languages spoken in the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 224
+ },
+ "what are the languages spoken in the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 209
+ },
+ "what are the languages spoken in the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 225
+ },
+ "what are the languages spoken in the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 181
+ },
+ "what are the languages spoken in the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 218
+ },
+ "what are the main languages in [x] acted films": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 261
+ },
+ "what are the main languages in [x] directed films": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 138
+ },
+ "what are the main languages in [x] directed movies": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 169
+ },
+ "what are the main languages in [x] starred movies": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 235
+ },
+ "what are the main languages in [x] written films": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 211
+ },
+ "what are the main languages in [x] written movies": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 226
+ },
+ "what are the movies that are directed by the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 861
+ },
+ "what are the movies that have the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 897
+ },
+ "what are the movies that have the same screenwriter of [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 693
+ },
+ "what are the primary languages in the films acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 251
+ },
+ "what are the primary languages in the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 136
+ },
+ "what are the primary languages in the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 238
+ },
+ "what are the primary languages in the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 255
+ },
+ "what are the primary languages in the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 146
+ },
+ "what are the primary languages in the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 208
+ },
+ "what genres are the films acted by [x] in": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 678
+ },
+ "what genres are the films directed by [x] in": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 420
+ },
+ "what genres are the films written by [x] in": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 704
+ },
+ "what genres are the movies acted by [x] in": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 724
+ },
+ "what genres are the movies directed by [x] in": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 406
+ },
+ "what genres are the movies written by [x] in": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 706
+ },
+ "what genres do the films directed by [x] fall under": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 412
+ },
+ "what genres do the films starred by [x] fall under": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 719
+ },
+ "what genres do the films written by [x] fall under": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 676
+ },
+ "what genres do the movies acted by [x] fall under": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 704
+ },
+ "what genres do the movies directed by [x] fall under": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 442
+ },
+ "what genres do the movies written by [x] fall under": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 729
+ },
+ "what languages are the films directed by [x] in": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 136
+ },
+ "what languages are the films starred by [x] in": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 266
+ },
+ "what languages are the films written by [x] in": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 217
+ },
+ "what languages are the movies acted by [x] in": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 225
+ },
+ "what languages are the movies directed by [x] in": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 137
+ },
+ "what languages are the movies written by [x] in": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "in_language",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 183
+ },
+ "what types are the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 438
+ },
+ "what types are the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 715
+ },
+ "what types are the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 714
+ },
+ "what types are the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 422
+ },
+ "what types are the movies starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 633
+ },
+ "what types are the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "has_genre",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 673
+ },
+ "what were the release dates of [x] acted films": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 807
+ },
+ "what were the release dates of [x] directed films": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 467
+ },
+ "what were the release dates of [x] directed movies": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 481
+ },
+ "what were the release dates of [x] starred movies": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 850
+ },
+ "what were the release dates of [x] written films": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 812
+ },
+ "what were the release dates of [x] written movies": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 846
+ },
+ "what were the release years of the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 836
+ },
+ "what were the release years of the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 491
+ },
+ "what were the release years of the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 774
+ },
+ "what were the release years the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 475
+ },
+ "what were the release years the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 785
+ },
+ "what were the release years the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 813
+ },
+ "when did the films directed by [x] release": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 472
+ },
+ "when did the films starred by [x] release": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 851
+ },
+ "when did the films written by [x] release": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 772
+ },
+ "when did the movies acted by [x] release": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 778
+ },
+ "when did the movies directed by [x] release": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 470
+ },
+ "when did the movies written by [x] release": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 800
+ },
+ "when were the films acted by [x] released": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 744
+ },
+ "when were the films directed by [x] released": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 484
+ },
+ "when were the films written by [x] released": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 888
+ },
+ "when were the movies directed by [x] released": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 486
+ },
+ "when were the movies starred by [x] released": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 811
+ },
+ "when were the movies written by [x] released": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "release_year",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 817
+ },
+ "which directors co-directed films with [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 137
+ },
+ "which directors co-directed movies with [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 124
+ },
+ "which films have the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 925
+ },
+ "which films have the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 944
+ },
+ "which films have the same screenwriter of [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 719
+ },
+ "which films share the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 921
+ },
+ "which films share the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 929
+ },
+ "which films share the screenwriter with [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 681
+ },
+ "which movies have the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 981
+ },
+ "which movies have the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 956
+ },
+ "which movies have the same screenwriter of [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 738
+ },
+ "which movies share the same actor of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    1
+   ],
+   [
+    "starred_actors",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 963
+ },
+ "which movies share the same director of [x]": {
+  "label": [
+   [
+    "directed_by",
+    1
+   ],
+   [
+    "directed_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 948
+ },
+ "which movies share the screenwriter with [x]": {
+  "label": [
+   [
+    "written_by",
+    1
+   ],
+   [
+    "written_by",
+    -1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 682
+ },
+ "which person directed the films acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 692
+ },
+ "which person directed the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 606
+ },
+ "which person directed the movies starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 737
+ },
+ "which person directed the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 604
+ },
+ "which person wrote the films acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 683
+ },
+ "which person wrote the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 277
+ },
+ "which person wrote the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 270
+ },
+ "which person wrote the movies starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 698
+ },
+ "which screenwriters co-wrote films with [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 553
+ },
+ "which screenwriters co-wrote movies with [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 563
+ },
+ "who acted in the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 402
+ },
+ "who acted in the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 705
+ },
+ "who acted in the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 384
+ },
+ "who acted in the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 695
+ },
+ "who acted together with [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 782
+ },
+ "who appeared in the same movie with [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 765
+ },
+ "who are co-stars of [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 754
+ },
+ "who are film co-directors of [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 164
+ },
+ "who are film co-writers of [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 614
+ },
+ "who are movie co-directors of [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 142
+ },
+ "who are movie co-writers of [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 544
+ },
+ "who are the actors in the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 396
+ },
+ "who are the actors in the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 679
+ },
+ "who are the actors in the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 367
+ },
+ "who are the actors in the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 633
+ },
+ "who are the actors of the director [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 386
+ },
+ "who are the actors of the screenwriter [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 686
+ },
+ "who are the directors of the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 756
+ },
+ "who are the directors of the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 597
+ },
+ "who are the directors of the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 726
+ },
+ "who are the directors of the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 558
+ },
+ "who are the writers of the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 267
+ },
+ "who are the writers of the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 663
+ },
+ "who are the writers of the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 683
+ },
+ "who are the writers of the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 311
+ },
+ "who co-directed films with [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 124
+ },
+ "who co-starred with [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 729
+ },
+ "who co-wrote films with [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 571
+ },
+ "who directed films together with [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 160
+ },
+ "who directed movies together with [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 165
+ },
+ "who directed the films starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 745
+ },
+ "who directed the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 523
+ },
+ "who directed the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 750
+ },
+ "who directed the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 554
+ },
+ "who is listed as director of [x] acted films": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 740
+ },
+ "who is listed as director of [x] starred movies": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 743
+ },
+ "who is listed as director of [x] written films": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 584
+ },
+ "who is listed as director of [x] written movies": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "directed_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 575
+ },
+ "who is listed as screenwriter of [x] acted films": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 676
+ },
+ "who is listed as screenwriter of [x] directed films": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 265
+ },
+ "who is listed as screenwriter of [x] directed movies": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 269
+ },
+ "who is listed as screenwriter of [x] starred movies": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 654
+ },
+ "who starred in the films directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 410
+ },
+ "who starred in the films written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 666
+ },
+ "who starred in the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 377
+ },
+ "who starred in the movies written by [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 679
+ },
+ "who starred movies for the director [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 368
+ },
+ "who starred movies for the writer [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 664
+ },
+ "who starred together with [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "starred_actors",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 748
+ },
+ "who wrote films together with [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 606
+ },
+ "who wrote movies together with [x]": {
+  "label": [
+   [
+    "written_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 539
+ },
+ "who wrote the movies acted by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 693
+ },
+ "who wrote the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 323
+ },
+ "who wrote the screenplay for the movies directed by [x]": {
+  "label": [
+   [
+    "directed_by",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 314
+ },
+ "who wrote the screenplay for the movies starred by [x]": {
+  "label": [
+   [
+    "starred_actors",
+    -1
+   ],
+   [
+    "written_by",
+    1
+   ]
+  ],
+  "score": 1.0,
+  "examples": 700
+ }
+}

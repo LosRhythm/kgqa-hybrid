@@ -1,0 +1,908 @@
+{
+ "config": {
+  "calib_size": 500,
+  "calib_total": 1000
+ },
+ "k": {
+  "5": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 105,
+     "nb_accuracy": 0.8653,
+     "retriever_accuracy": 0.6796,
+     "fixed_fusion_accuracy": 0.8656,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        1.5534,
+        1.226,
+        1.8346
+       ],
+       "calib_accuracy": 0.872,
+       "test_accuracy": 0.8739
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        1.6985,
+        1.2889,
+        0.8131
+       ],
+       "calib_accuracy": 0.872,
+       "test_accuracy": 0.8739
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        1.7834,
+        1.1703,
+        0.9426
+       ],
+       "calib_accuracy": 0.872,
+       "test_accuracy": 0.8739
+      }
+     ],
+     "word_nb_accuracy": 0.6845,
+     "seconds": 3.9
+    },
+    {
+     "seed": 2,
+     "train_examples": 105,
+     "nb_accuracy": 0.7957,
+     "retriever_accuracy": 0.637,
+     "fixed_fusion_accuracy": 0.8156,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        1.9233,
+        1.4496,
+        1.0825
+       ],
+       "calib_accuracy": 0.82,
+       "test_accuracy": 0.8164
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        1.6985,
+        1.2889,
+        0.8131
+       ],
+       "calib_accuracy": 0.82,
+       "test_accuracy": 0.8164
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        1.6833,
+        1.2326,
+        0.9663
+       ],
+       "calib_accuracy": 0.82,
+       "test_accuracy": 0.8164
+      }
+     ],
+     "word_nb_accuracy": 0.7063,
+     "seconds": 4.0
+    },
+    {
+     "seed": 3,
+     "train_examples": 105,
+     "nb_accuracy": 0.8008,
+     "retriever_accuracy": 0.6508,
+     "fixed_fusion_accuracy": 0.8181,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        1.5534,
+        1.226,
+        1.8346
+       ],
+       "calib_accuracy": 0.838,
+       "test_accuracy": 0.8272
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        1.6985,
+        1.2889,
+        0.8131
+       ],
+       "calib_accuracy": 0.838,
+       "test_accuracy": 0.8272
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.8699,
+        0.6238,
+        0.1322
+       ],
+       "calib_accuracy": 0.838,
+       "test_accuracy": 0.8272
+      }
+     ],
+     "word_nb_accuracy": 0.7222,
+     "seconds": 4.3
+    }
+   ],
+   "word_nb": []
+  },
+  "10": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 210,
+     "nb_accuracy": 0.9283,
+     "retriever_accuracy": 0.8709,
+     "fixed_fusion_accuracy": 0.9384,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.2195,
+        0.8503,
+        0.9719
+       ],
+       "calib_accuracy": 0.926,
+       "test_accuracy": 0.9475
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.2747,
+        1.0977,
+        1.1786
+       ],
+       "calib_accuracy": 0.926,
+       "test_accuracy": 0.9475
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.4374,
+        1.6598,
+        1.3153
+       ],
+       "calib_accuracy": 0.926,
+       "test_accuracy": 0.9475
+      }
+     ],
+     "word_nb_accuracy": 0.8287,
+     "seconds": 4.0
+    },
+    {
+     "seed": 2,
+     "train_examples": 210,
+     "nb_accuracy": 0.8983,
+     "retriever_accuracy": 0.8586,
+     "fixed_fusion_accuracy": 0.9256,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.926,
+       "test_accuracy": 0.9256
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        1.0445,
+        1.6685,
+        1.3866
+       ],
+       "calib_accuracy": 0.928,
+       "test_accuracy": 0.9279
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        1.1269,
+        1.7975,
+        0.3897
+       ],
+       "calib_accuracy": 0.928,
+       "test_accuracy": 0.9279
+      }
+     ],
+     "word_nb_accuracy": 0.8349,
+     "seconds": 4.3
+    },
+    {
+     "seed": 3,
+     "train_examples": 210,
+     "nb_accuracy": 0.9132,
+     "retriever_accuracy": 0.8708,
+     "fixed_fusion_accuracy": 0.9466,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.94,
+       "test_accuracy": 0.9466
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.94,
+       "test_accuracy": 0.9466
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.94,
+       "test_accuracy": 0.9466
+      }
+     ],
+     "word_nb_accuracy": 0.8783,
+     "seconds": 4.2
+    }
+   ],
+   "word_nb": []
+  },
+  "20": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 420,
+     "nb_accuracy": 0.95,
+     "retriever_accuracy": 0.9424,
+     "fixed_fusion_accuracy": 0.9664,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.5608,
+        0.9704,
+        1.9615
+       ],
+       "calib_accuracy": 0.978,
+       "test_accuracy": 0.9774
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        1.2664,
+        1.9349,
+        1.3661
+       ],
+       "calib_accuracy": 0.978,
+       "test_accuracy": 0.9774
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.5963,
+        1.4835,
+        1.4443
+       ],
+       "calib_accuracy": 0.978,
+       "test_accuracy": 0.9774
+      }
+     ],
+     "word_nb_accuracy": 0.9711,
+     "seconds": 4.4
+    },
+    {
+     "seed": 2,
+     "train_examples": 420,
+     "nb_accuracy": 0.9826,
+     "retriever_accuracy": 0.976,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.998,
+       "test_accuracy": 0.9934
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.998,
+       "test_accuracy": 0.9934
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.5,
+        0.5,
+        0.25
+       ],
+       "calib_accuracy": 0.998,
+       "test_accuracy": 0.9934
+      }
+     ],
+     "word_nb_accuracy": 0.9751,
+     "seconds": 4.2
+    },
+    {
+     "seed": 3,
+     "train_examples": 420,
+     "nb_accuracy": 0.9238,
+     "retriever_accuracy": 0.9237,
+     "fixed_fusion_accuracy": 0.9471,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.1854,
+        1.118,
+        1.6174
+       ],
+       "calib_accuracy": 0.958,
+       "test_accuracy": 0.9646
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.1634,
+        1.0097,
+        1.058
+       ],
+       "calib_accuracy": 0.958,
+       "test_accuracy": 0.9646
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.255,
+        1.5129,
+        0.2971
+       ],
+       "calib_accuracy": 0.958,
+       "test_accuracy": 0.9646
+      }
+     ],
+     "word_nb_accuracy": 0.9366,
+     "seconds": 4.3
+    }
+   ],
+   "word_nb": []
+  },
+  "50": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 1050,
+     "nb_accuracy": 0.9824,
+     "retriever_accuracy": 0.9848,
+     "fixed_fusion_accuracy": 0.9881,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.2958,
+        1.6393,
+        1.3666
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 0.9966
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.4038,
+        1.7689,
+        1.3596
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 0.9966
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.3606,
+        1.4937,
+        1.5044
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 0.9966
+      }
+     ],
+     "word_nb_accuracy": 0.9902,
+     "seconds": 4.5
+    },
+    {
+     "seed": 2,
+     "train_examples": 1050,
+     "nb_accuracy": 0.9876,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9876,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 0.9942,
+     "seconds": 4.2
+    },
+    {
+     "seed": 3,
+     "train_examples": 1050,
+     "nb_accuracy": 0.9823,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9876,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 4.6
+    }
+   ],
+   "word_nb": []
+  },
+  "100": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 2100,
+     "nb_accuracy": 0.9934,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 4.5
+    },
+    {
+     "seed": 2,
+     "train_examples": 2100,
+     "nb_accuracy": 0.9881,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 4.3
+    },
+    {
+     "seed": 3,
+     "train_examples": 2100,
+     "nb_accuracy": 0.9881,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 3.8
+    }
+   ],
+   "word_nb": []
+  },
+  "0": {
+   "runs": [
+    {
+     "seed": 1,
+     "train_examples": 118980,
+     "nb_accuracy": 0.9934,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 10.6
+    },
+    {
+     "seed": 2,
+     "train_examples": 118980,
+     "nb_accuracy": 0.9934,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 10.4
+    },
+    {
+     "seed": 3,
+     "train_examples": 118980,
+     "nb_accuracy": 0.9934,
+     "retriever_accuracy": 1.0,
+     "fixed_fusion_accuracy": 0.9934,
+     "ga_runs": [
+      {
+       "ga_seed": 1,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 2,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      },
+      {
+       "ga_seed": 3,
+       "weights": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "calib_accuracy": 1.0,
+       "test_accuracy": 1.0
+      }
+     ],
+     "word_nb_accuracy": 1.0,
+     "seconds": 10.6
+    }
+   ],
+   "word_nb": []
+  }
+ },
+ "calibration_sensitivity": {
+  "50": {
+   "accuracy_mean": 0.95,
+   "accuracy_std": 0.0,
+   "accuracies": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "weights": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "100": {
+   "accuracy_mean": 0.9774,
+   "accuracy_std": 0.0,
+   "accuracies": [
+    0.9774,
+    0.9774,
+    0.9774
+   ],
+   "weights": [
+    [
+     0.5608,
+     0.9704,
+     1.9615
+    ],
+    [
+     1.2664,
+     1.9349,
+     1.3661
+    ],
+    [
+     0.5963,
+     1.4835,
+     1.4443
+    ]
+   ]
+  },
+  "200": {
+   "accuracy_mean": 0.9774,
+   "accuracy_std": 0.0,
+   "accuracies": [
+    0.9774,
+    0.9774,
+    0.9774
+   ],
+   "weights": [
+    [
+     0.5608,
+     0.9704,
+     1.9615
+    ],
+    [
+     1.2664,
+     1.9349,
+     1.3661
+    ],
+    [
+     0.5963,
+     1.4835,
+     1.4443
+    ]
+   ]
+  },
+  "500": {
+   "accuracy_mean": 0.9774,
+   "accuracy_std": 0.0,
+   "accuracies": [
+    0.9774,
+    0.9774,
+    0.9774
+   ],
+   "weights": [
+    [
+     0.5608,
+     0.9704,
+     1.9615
+    ],
+    [
+     1.2664,
+     1.9349,
+     1.3661
+    ],
+    [
+     0.5963,
+     1.4835,
+     1.4443
+    ]
+   ]
+  },
+  "1000": {
+   "accuracy_mean": 0.9774,
+   "accuracy_std": 0.0,
+   "accuracies": [
+    0.9774,
+    0.9774,
+    0.9774
+   ],
+   "weights": [
+    [
+     0.5608,
+     0.9704,
+     1.9615
+    ],
+    [
+     1.2664,
+     1.9349,
+     1.3661
+    ],
+    [
+     0.5963,
+     1.4835,
+     1.4443
+    ]
+   ]
+  }
+ }
+}

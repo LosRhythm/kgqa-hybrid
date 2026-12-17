@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KGQA-Hybrid · 知识图谱多跳问答</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">KG</div>
+      <div>
+        <h1>KGQA-Hybrid</h1>
+        <p>知识图谱多跳问答系统</p>
+      </div>
+    </div>
+    <div class="top-meta">
+      <span class="pill">MetaQA 2-hop</span>
+      <span class="pill">语义意图 · 对比检索 · 路径证据</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel">
+        <div class="panel-title"><span>示例问题</span><small>点击即可推理</small></div>
+        <div id="examples" class="examples"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title"><span>系统概况</span></div>
+        <div class="stat-grid">
+          <div class="stat"><strong id="stat-entities">—</strong><span>图谱实体</span></div>
+          <div class="stat"><strong id="stat-triples">—</strong><span>三元组</span></div>
+          <div class="stat"><strong id="stat-relations">—</strong><span>关系类型</span></div>
+          <div class="stat"><strong id="stat-intents">—</strong><span>意图类别</span></div>
+        </div>
+        <p class="hint">系统只返回知识图谱中可由显式路径到达的答案。置信度低于阈值时会提示需要人工复核。</p>
+      </section>
+    </aside>
+
+    <section class="main">
+      <form id="qa-form" class="ask-card">
+        <label for="question">输入自然语言问题</label>
+        <div class="ask-row">
+          <input id="question" name="question" type="text" autocomplete="off"
+                 placeholder="例如：which person wrote the films directed by [Yuriy Norshteyn]">
+          <button type="submit" id="ask-btn">开始推理</button>
+        </div>
+        <p class="hint">用 [实体名] 标出主题实体；不标注时，系统会在图谱中匹配最长的实体名。</p>
+      </form>
+
+      <div id="result" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    《人工智能》课程论文项目 · 知识图谱多跳问答 · 本地离线推理
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -25,4 +25,4 @@
    - 所有答案都有图谱路径证据；
    - 代码、数据、评测脚本均在 GitHub 仓库。
 
-提交前请将论文中的 GitHub 链接替换为实际仓库地址，并确认专业字段已填写。
+演示视频中可展示仓库地址 https://github.com/LosRhythm/kgqa-hybrid。

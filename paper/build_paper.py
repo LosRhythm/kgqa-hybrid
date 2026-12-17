@@ -124,7 +124,7 @@ def main():
             add_run(p, " " * trailing, cn="宋体", size=value_size, bold=True, underline=True)
 
     rebuild_field(paras[8], "学    院：", "数学与信息学院（软件学院）", trailing=8)
-    rebuild_field(paras[9], "专    业：", "", trailing=42)
+    rebuild_field(paras[9], "专    业：", "软件工程（2024级）", trailing=22)
     rebuild_field(paras[10], "姓    名：", "骆韵森", trailing=18)
     rebuild_field(paras[11], "学    号：", "202425220316", trailing=16)
 
@@ -137,7 +137,7 @@ def main():
     add_run(p12, "    职称    ", cn="宋体", size=15, bold=True)
     add_run(p12, "副教授", cn="宋体", size=15, bold=True, underline=True)
 
-    rebuild_field(paras[13], "GitHub网址：", "https://github.com/REPLACE-ME/kgqa-hybrid",
+    rebuild_field(paras[13], "GitHub网址：", "https://github.com/LosRhythm/kgqa-hybrid",
                   value_size=11, trailing=0)
     rebuild_field(paras[14], "拟投期刊：", "无", value_size=15, trailing=34)
     rebuild_field(paras[15], "提交日期：", "2026年12月17日", value_size=15, trailing=0)
@@ -536,7 +536,7 @@ def main():
     for ref in refs:
         doc.add_paragraph(ref, style="Paper Ref")
 
-    doc.add_paragraph("项目源代码：https://github.com/REPLACE-ME/kgqa-hybrid", style="Paper Note")
+    doc.add_paragraph("项目源代码：https://github.com/LosRhythm/kgqa-hybrid", style="Paper Note")
     doc.add_paragraph("演示视频：随课程提交（不超过 1 分钟）。", style="Paper Note")
     doc.add_paragraph("数据来源：MetaQA（CC 许可）[1]。", style="Paper Note")
 
